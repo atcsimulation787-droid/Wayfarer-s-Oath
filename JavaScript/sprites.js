@@ -1,0 +1,217 @@
+function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
+    if (position === 1.1) {
+
+        rect(x-30, y, 45, 5, "black")
+        rect(x-35, y+5, 5, 30, "black")
+        rect(x+15, y+5, 5, 30, "black")
+        rect(x-30, y+5, 45, 10, 'rgb(61, 29, 6)') //MainSprite1 Base
+        rect(x-30, y+15, 45, 25, 'rgb(250, 190, 86)')
+        rect(x-30, y+15, 10, 5, 'rgb(96, 50, 17)') //MainSprite1 Facial Details
+        rect(x, y+10, 15, 5, 'rgb(77, 40, 14)')
+        rect(x-10, y+10, 10, 5, "rgb(250, 190, 86)")
+        rect(x-30, y+10, 20, 5, 'rgb(77, 40, 14)')
+        rect(x-25, y+20, 15, 5, "black")
+        rect(x-5, y+20, 15, 5, "black")
+
+        rect(x-30, y+35, 10, 5) //Neck/Body
+        rect(x+5, y+35, 10, 5)
+        rect(x-35, y+40, 5, 40, "black")
+        rect(x+15, y+40, 5, 40,"black")
+        rect(x-30, y+40, 45, 40, 'rgb(49, 91, 59)')
+        rect(x-30, y+55, 45, 20, 'rgb(39, 80, 49)')
+        rect(x-30, y+65, 45, 5, 'rgb(67, 44, 7)')
+        rect(x-30, y+75, 45, 5, 'rgb(37, 70, 45)')
+        rect(x-30, y+50, 10, 5, 'rgb(39, 80, 49)')
+        rect(x-10, y+55, 10, 5, 'rgb(49, 91, 59)')
+        rect(x+20, y+35, 15, 15, 'rgb(143, 142, 142)') //The Sword
+        rect(x+25, y+30, 15, 15, 'rgb(143, 142, 142)')
+        rect(x+40, y+15, 15, 15, 'rgb(143, 142, 142)')
+        pixel(x+25, y+40, 'rgb(255, 254, 254)')
+        pixel(x+30, y+35, 'rgb(255, 254, 254)')
+        rect(x+35, y+25, 10, 10, 'rgb(104, 71, 11)')
+        pixel(x+45, y+20, 'rgb(255, 254, 254)')
+        rect(x-40, y+40, 5, 5, "black") //Left Arm
+        rect(x-45, y+45, 5, 40, 'black')
+        rect(x-40, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x-40, y+45, 5, 15, 'rgb(49, 91, 59)')
+        pixel(x-40, y+85, 'black')
+        rect(x+20, y+40, 5, 5, "black") //Right Arm
+        rect(x+25, y+45, 5, 40, "black")
+        pixel(x+20, y+85, "black")
+        rect(x+20, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x+20, y+45, 5, 15, 'rgb(49, 91, 59)')
+        rect(x-35, y+80, 55, 5, 'black') //Legs
+        rect(x-35, y+85, 5, 35, 'black')
+        rect(x+15, y+85, 5, 35, 'black')
+        rect(x-30, y+85, 20, 30, 'rgb(57, 51, 46)')
+        rect(x-10, y+85, 5, 30, 'black')
+        rect(x-5, y+85, 20, 30, 'rgb(57, 51, 46)')
+        rect(x-30, y+100, 20, 15, 'rgb(50, 44, 39)')
+        rect(x-5, y+100, 20, 15, 'rgb(50, 44, 39)')
+        pixel(x-30, y+95, 'rgb(50, 44, 39)')
+        pixel(x-5, y+95, 'rgb(50, 44, 39)')
+        rect(x-35, y+115, 55, 5, 'black')
+    }
+    else if (position === 1.2) {
+
+        rect(x-30, y, 45, 5, "black")
+        rect(x-35, y+5, 5, 30, "black")
+        rect(x+15, y+5, 5, 30, "black")
+        rect(x-30, y+5, 45, 10, 'rgb(61, 29, 6)') //MainSprite1 Base
+        rect(x-30, y+15, 45, 25, 'rgb(250, 190, 86)')
+        rect(x-30, y+15, 10, 5, 'rgb(96, 50, 17)') //MainSprite1 Facial Details
+        rect(x, y+10, 15, 5, 'rgb(77, 40, 14)')
+        rect(x-10, y+10, 10, 5, "rgb(250, 190, 86)")
+        rect(x-30, y+10, 20, 5, 'rgb(77, 40, 14)')
+        rect(x-25, y+20, 15, 5, "black")
+        rect(x-5, y+20, 15, 5, "black")
+
+        rect(x-30, y+35, 10, 5) //Neck/Body
+        rect(x+5, y+35, 10, 5)
+        rect(x-35, y+40, 5, 40, "black")
+        rect(x+15, y+40, 5, 40,"black")
+        rect(x-30, y+40, 45, 40, 'rgb(49, 91, 59)')
+        rect(x-30, y+55, 45, 20, 'rgb(39, 80, 49)')
+        rect(x-30, y+65, 45, 5, 'rgb(67, 44, 7)')
+        rect(x-30, y+75, 45, 5, 'rgb(37, 70, 45)')
+        rect(x-30, y+50, 10, 5, 'rgb(39, 80, 49)')
+        rect(x-10, y+55, 10, 5, 'rgb(49, 91, 59)')
+        rect(x+20, y+35, 15, 15, 'rgb(143, 142, 142)') //The Sword
+        rect(x+25, y+30, 15, 15, 'rgb(143, 142, 142)')
+        rect(x+40, y+15, 15, 15, 'rgb(143, 142, 142)')
+        pixel(x+25, y+40, 'rgb(255, 254, 254)')
+        pixel(x+30, y+35, 'rgb(255, 254, 254)')
+        rect(x+35, y+25, 10, 10, 'rgb(104, 71, 11)')
+        pixel(x+45, y+20, 'rgb(255, 254, 254)')
+        rect(x-40, y+40, 5, 5, "black") //Left Arm
+        rect(x-45, y+45, 5, 40, 'black')
+        rect(x-40, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x-40, y+45, 5, 15, 'rgb(49, 91, 59)')
+        pixel(x-40, y+85, 'black')
+        rect(x+20, y+40, 5, 5, "black") //Right Arm
+        rect(x+25, y+45, 5, 40, "black")
+        pixel(x+20, y+85, "black")
+        rect(x+20, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x+20, y+45, 5, 15, 'rgb(49, 91, 59)')
+        rect(x-35, y+80, 55, 5, 'black') //Legs
+        rect(x-35, y+85, 5, 34, 'black') //Right Leg
+        rect(x+15, y+85, 5, 30, 'black') //Left Leg
+        rect(x-30, y+85, 20, 30, 'rgb(57, 51, 46)') //Right Leg
+        rect(x-10, y+85, 5, 30, 'black')
+        rect(x-5, y+85, 20, 20, 'rgb(57, 51, 46)') //Left Leg
+        rect(x-30, y+100, 20, 15, 'rgb(50, 44, 39)') //Right Leg
+        rect(x-5, y+100, 20, 10, 'rgb(50, 44, 39)') //Left Leg
+        pixel(x-30, y+95, 'rgb(50, 44, 39)') //Right Leg
+        pixel(x-5, y+95, 'rgb(50, 44, 39)') //Left Leg
+        rect(x-35, y+115, 30, 5, 'black')
+        rect(x-5, y+110, 25, 5, 'black')
+    }
+    else if (position === 1.3) {
+
+    rect(x-30, y, 45, 5, "black")
+        rect(x-35, y+5, 5, 30, "black")
+        rect(x+15, y+5, 5, 30, "black")
+        rect(x-30, y+5, 45, 10, 'rgb(61, 29, 6)') //MainSprite1 Base
+        rect(x-30, y+15, 45, 25, 'rgb(250, 190, 86)')
+        rect(x-30, y+15, 10, 5, 'rgb(96, 50, 17)') //MainSprite1 Facial Details
+        rect(x, y+10, 15, 5, 'rgb(77, 40, 14)')
+        rect(x-10, y+10, 10, 5, "rgb(250, 190, 86)")
+        rect(x-30, y+10, 20, 5, 'rgb(77, 40, 14)')
+        rect(x-25, y+20, 15, 5, "black")
+        rect(x-5, y+20, 15, 5, "black")
+
+        rect(x-30, y+35, 10, 5) //Neck/Body
+        rect(x+5, y+35, 10, 5)
+        rect(x-35, y+40, 5, 40, "black")
+        rect(x+15, y+40, 5, 40,"black")
+        rect(x-30, y+40, 45, 40, 'rgb(49, 91, 59)')
+        rect(x-30, y+55, 45, 20, 'rgb(39, 80, 49)')
+        rect(x-30, y+65, 45, 5, 'rgb(67, 44, 7)')
+        rect(x-30, y+75, 45, 5, 'rgb(37, 70, 45)')
+        rect(x-30, y+50, 10, 5, 'rgb(39, 80, 49)')
+        rect(x-10, y+55, 10, 5, 'rgb(49, 91, 59)')
+        rect(x+20, y+35, 15, 15, 'rgb(143, 142, 142)') //The Sword
+        rect(x+25, y+30, 15, 15, 'rgb(143, 142, 142)')
+        rect(x+40, y+15, 15, 15, 'rgb(143, 142, 142)')
+        pixel(x+25, y+40, 'rgb(255, 254, 254)')
+        pixel(x+30, y+35, 'rgb(255, 254, 254)')
+        rect(x+35, y+25, 10, 10, 'rgb(104, 71, 11)')
+        pixel(x+45, y+20, 'rgb(255, 254, 254)')
+        rect(x-40, y+40, 5, 5, "black") //Left Arm
+        rect(x-45, y+45, 5, 40, 'black')
+        rect(x-40, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x-40, y+45, 5, 15, 'rgb(49, 91, 59)')
+        pixel(x-40, y+85, 'black')
+        rect(x+20, y+40, 5, 5, "black") //Right Arm
+        rect(x+25, y+45, 5, 40, "black")
+        pixel(x+20, y+85, "black")
+        rect(x+20, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x+20, y+45, 5, 15, 'rgb(49, 91, 59)')
+        rect(x-35, y+80, 55, 5, 'black') //Legs
+        rect(x-35, y+85, 5, 35, 'black')
+        rect(x+15, y+85, 5, 35, 'black')
+        rect(x-30, y+85, 20, 30, 'rgb(57, 51, 46)')
+        rect(x-10, y+85, 5, 30, 'black')
+        rect(x-5, y+85, 20, 30, 'rgb(57, 51, 46)')
+        rect(x-30, y+100, 20, 15, 'rgb(50, 44, 39)')
+        rect(x-5, y+100, 20, 15, 'rgb(50, 44, 39)')
+        pixel(x-30, y+95, 'rgb(50, 44, 39)')
+        pixel(x-5, y+95, 'rgb(50, 44, 39)')
+        rect(x-35, y+115, 55, 5, 'black')
+    }
+    else if (position === 1.4) {
+
+        rect(x-30, y, 45, 5, "black")
+        rect(x-35, y+5, 5, 30, "black")
+        rect(x+15, y+5, 5, 30, "black")
+        rect(x-30, y+5, 45, 10, 'rgb(61, 29, 6)') //MainSprite1 Base
+        rect(x-30, y+15, 45, 25, 'rgb(250, 190, 86)')
+        rect(x-30, y+15, 10, 5, 'rgb(96, 50, 17)') //MainSprite1 Facial Details
+        rect(x, y+10, 15, 5, 'rgb(77, 40, 14)')
+        rect(x-10, y+10, 10, 5, "rgb(250, 190, 86)")
+        rect(x-30, y+10, 20, 5, 'rgb(77, 40, 14)')
+        rect(x-25, y+20, 15, 5, "black")
+        rect(x-5, y+20, 15, 5, "black")
+
+        rect(x-30, y+35, 10, 5) //Neck/Body
+        rect(x+5, y+35, 10, 5)
+        rect(x-35, y+40, 5, 40, "black")
+        rect(x+15, y+40, 5, 40,"black")
+        rect(x-30, y+40, 45, 40, 'rgb(49, 91, 59)')
+        rect(x-30, y+55, 45, 20, 'rgb(39, 80, 49)')
+        rect(x-30, y+65, 45, 5, 'rgb(67, 44, 7)')
+        rect(x-30, y+75, 45, 5, 'rgb(37, 70, 45)')
+        rect(x-30, y+50, 10, 5, 'rgb(39, 80, 49)')
+        rect(x-10, y+55, 10, 5, 'rgb(49, 91, 59)')
+        rect(x+20, y+35, 15, 15, 'rgb(143, 142, 142)') //The Sword
+        rect(x+25, y+30, 15, 15, 'rgb(143, 142, 142)')
+        rect(x+40, y+15, 15, 15, 'rgb(143, 142, 142)')
+        pixel(x+25, y+40, 'rgb(255, 254, 254)')
+        pixel(x+30, y+35, 'rgb(255, 254, 254)')
+        rect(x+35, y+25, 10, 10, 'rgb(104, 71, 11)')
+        pixel(x+45, y+20, 'rgb(255, 254, 254)')
+        rect(x-40, y+40, 5, 5, "black") //Left Arm
+        rect(x-45, y+45, 5, 40, 'black')
+        rect(x-40, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x-40, y+45, 5, 15, 'rgb(49, 91, 59)')
+        pixel(x-40, y+85, 'black')
+        rect(x+20, y+40, 5, 5, "black") //Right Arm
+        rect(x+25, y+45, 5, 40, "black")
+        pixel(x+20, y+85, "black")
+        rect(x+20, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x+20, y+45, 5, 15, 'rgb(49, 91, 59)')
+        rect(x-35, y+80, 55, 5, 'black') //Legs
+        rect(x-35, y+85, 5, 30, 'black') //Right Leg
+        rect(x+15, y+85, 5, 35, 'black') //Left Leg
+        rect(x-5, y+85, 20, 30, 'rgb(57, 51, 46)') //Right Leg
+        rect(x-10, y+85, 5, 30, 'black')
+        rect(x-30, y+85, 20, 20, 'rgb(57, 51, 46)') //Left Leg
+        rect(x-5, y+100, 20, 15, 'rgb(50, 44, 39)') //Right Leg
+        rect(x-30, y+100, 20, 10, 'rgb(50, 44, 39)') //Left Leg
+        pixel(x-5, y+95, 'rgb(50, 44, 39)') //Right Leg
+        pixel(x-30, y+95, 'rgb(50, 44, 39)') //Left Leg
+        rect(x-5, y+115, 25, 5, 'black')
+        rect(x-35, y+110, 30, 5, 'black')
+    }
+    
+}
