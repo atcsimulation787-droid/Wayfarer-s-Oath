@@ -11,7 +11,7 @@ function pixel(x, y, color) {
 }
 let GrassyPlainsBG = "rgb(69, 201, 21)"
 function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
-    if (position = 1.1) {
+    if (position === 1.1) {
 
         rect(x-30, y, 45, 5, "black")
         rect(x-35, y+5, 5, 30, "black")
@@ -58,9 +58,39 @@ function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
         rect(x-35, y+115, 55, 5, 'black')
     }
 }
+SprLocateX = 600
+SprLocateY = 400
+let keys = {};
+document.addEventListener("keydown", function(event) {
+    keys[event.key.toLowerCase()] = true;
+});
+
+document.addEventListener("keyup", function(event) {
+    keys[event.key.toLowerCase()] = false;
+});
+let lastMoveTime = 0;
+let moveDelay = 100; // milliseconds
 function gameLoop() { //All code making functions (Sprites, Items, BGs) should go in this function
     rect(0, 0, 5000, 5000, GrassyPlainsBG)
-    MainSprite1(600, 400, 1.1)
+    MainSprite1(SprLocateX, SprLocateY, 1.1)
+    if (Date.now() - lastMoveTime >= moveDelay) {
+    if (keys["w"]) {
+        SprLocateY -= 2.5;
+    }
+
+    if (keys["s"]) {
+        SprLocateY += 2.5;
+    }
+
+    if (keys["a"]) {
+        SprLocateX -= 2.5;
+    }
+
+    if (keys["d"]) {
+        SprLocateX += 2.5;
+    }
+    lastMoveTime = Date.now();
+}
 
     requestAnimationFrame(gameLoop)
 }
