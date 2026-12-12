@@ -35,7 +35,33 @@ function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
         rect(x-30, y+75, 45, 5, 'rgb(37, 70, 45)')
         rect(x-30, y+50, 10, 5, 'rgb(39, 80, 49)')
         rect(x-10, y+55, 10, 5, 'rgb(49, 91, 59)')
+        rect(x-40, y+40, 5, 5, "black") //Left Arm
+        rect(x-45, y+45, 5, 40, 'black')
+        rect(x-40, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x-40, y+45, 5, 15, 'rgb(49, 91, 59)')
+        pixel(x-40, y+85, 'black')
+        rect(x+20, y+40, 5, 5, "black") //Right Arm
+        rect(x+25, y+45, 5, 40, "black")
+        pixel(x+20, y+85, "black")
+        rect(x+20, y+45, 5, 40, 'rgb(250, 190, 86)')
+        rect(x+20, y+45, 5, 15, 'rgb(49, 91, 59)')
+        rect(x-35, y+80, 55, 5, 'black') //Legs
+        rect(x-35, y+85, 5, 35, 'black')
+        rect(x+15, y+85, 5, 35, 'black')
+        rect(x-30, y+85, 20, 30, 'rgb(57, 51, 46)')
+        rect(x-10, y+85, 5, 30, 'black')
+        rect(x-5, y+85, 20, 30, 'rgb(57, 51, 46)')
+        rect(x-30, y+100, 20, 15, 'rgb(50, 44, 39)')
+        rect(x-5, y+100, 20, 15, 'rgb(50, 44, 39)')
+        pixel(x-30, y+95, 'rgb(50, 44, 39)')
+        pixel(x-5, y+95, 'rgb(50, 44, 39)')
+        rect(x-35, y+115, 55, 5, 'black')
     }
 }
-rect(0, 0, 5000, 5000, GrassyPlainsBG) //The Background
-MainSprite1(600, 400, 1.1)
+function gameLoop() { //All code making functions (Sprites, Items, BGs) should go in this function
+    rect(0, 0, 5000, 5000, GrassyPlainsBG)
+    MainSprite1(600, 400, 1.1)
+
+    requestAnimationFrame(gameLoop)
+}
+gameLoop()
