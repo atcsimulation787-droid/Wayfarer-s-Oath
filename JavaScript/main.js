@@ -25,29 +25,48 @@ let lastMoveTime = 0;
 let moveDelay = 100; // milliseconds
 
 pos = 1.1;
-
+let lastDirection = ''
 function gameLoop() {
     rect(0, 0, 5000, 5000, GrassyPlainsBG);
     if (Date.now() - lastMoveTime >= moveDelay) {
 
 
         if (keys["a"]) {
+            if (lastDirection !== "a") {
+                pos = 3.1;
+            }
+            lastDirection = "a";
             SprLocateX -= 2;
-            pos = 1.1;
+            pos = Math.round((pos + 0.1) * 10) / 10;
+            if (pos > 3.4) {
+                pos = 3.1;
+            }
         }
 
-        if (keys["d"]) {
+        else if (keys["d"]) {
+            if (lastDirection !== "d") {
+                pos = 1.1;
+            }
+            lastDirection = "d";
             SprLocateX += 2;
             pos = 1.1;
         }
-        if (keys["s"]) {
+        else if (keys["s"]) {
+            if (lastDirection !== "s") {
+                pos = 1.1;
+            }
+            lastDirection = "s";
             SprLocateY += 2;
             pos = Math.round((pos + 0.1) * 10) / 10;
             if (pos > 1.4) {
                 pos = 1.1;
             }
         }
-        if (keys["w"]) {
+        else if (keys["w"]) {
+            if (lastDirection !== "w") {
+                pos = 2.1;
+            }
+            lastDirection = "w";
             SprLocateY -= 2;
             pos = Math.round((pos + 0.1) * 10) / 10;
 

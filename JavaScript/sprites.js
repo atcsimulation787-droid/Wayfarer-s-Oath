@@ -474,5 +474,17 @@ function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
 
 
     }
+    if (position === 3.1) {
+        rect(x-30, y, 45, 5, "black") //Head 
+        rect(x-35, y+5, 5, 30, "black")
+        rect(x+15, y+5, 5, 30, "black")
+        rect(x-30, y+15, 45, 25, 'rgb(250, 190, 86)')
+        rect(x-30, y+5, 45, 10, 'rgb(61, 29, 6)') //MainSprite1 Base
+        rect(x-5, y+15, 20, 10, 'rgb(61, 29, 6)')
+        rect(x, y+25, 15, 5)
+        rect(x-10, y+15, 5, 5)
+
+
+    }
     
 }
