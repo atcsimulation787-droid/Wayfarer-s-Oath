@@ -86,6 +86,7 @@ function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
         rect(x-30, y+65, 45, 5, 'rgb(67, 44, 7)')
         rect(x-30, y+75, 45, 5, 'rgb(37, 70, 45)')
         rect(x-30, y+50, 10, 5, 'rgb(39, 80, 49)')
+        rect(x-10, y+55, 10, 5, 'rgb(49, 91, 59)')
         rect(x-40, y+40, 5, 5, "black") //Left Arm
         rect(x-45, y+45, 5, 40, 'black')
         rect(x-40, y+45, 5, 40, 'rgb(250, 190, 86)')
