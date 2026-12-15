@@ -480,10 +480,19 @@ function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
         rect(x+15, y+5, 5, 30, "black")
         rect(x-30, y+15, 45, 25, 'rgb(250, 190, 86)')
         rect(x-30, y+5, 45, 10, 'rgb(61, 29, 6)') //MainSprite1 Base
-        rect(x-5, y+15, 20, 10, 'rgb(61, 29, 6)')
+        rect(x-5, y+15, 20, 10, 'rgb(82, 41, 12)')
+        rect(x+5, y+15, 10, 5, 'rgb(61, 29, 6)')
+        rect(x-30, y+10, 30, 5, 'rgb(82, 41, 12)')
         rect(x+5, y+25, 10, 5)
         rect(x-10, y+15, 5, 5)
+        rect(x-30, y+20, 10, 5, "black")
 
+        rect(x-30, y+35, 10, 5, 'black') //Neck/Body
+        rect(x+5, y+35, 10, 5, 'black')
+        rect(x-25, y+35, 5, 45)
+        rect(x+5, y+35, 5, 45)
+        rect(x-20, y+35, 25, 45, 'rgb(39, 80, 49)')
+        rect(x-20, y+35, 25, 20, 'rgb(49, 91, 59)')
 
     }
     
