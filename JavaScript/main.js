@@ -26,18 +26,24 @@ let lastMoveTime = 0;
 let moveDelay = 100; // milliseconds
 
 pos = 1.1;
+speed = 2
 let lastDirection = ''
 function gameLoop() {
     rect(0, 0, 5000, 5000, GrassyPlainsBG);
     if (Date.now() - lastMoveTime >= moveDelay) {
-
+        if (keys["shift"]) {
+            speed = 4
+        }
+        else {
+            speed = 2
+        }
 
         if (keys["a"]) {
             if (lastDirection !== "a") {
                 pos = 3.1;
             }
             lastDirection = "a";
-            SprLocateX -= 2;
+            SprLocateX -= speed;
             pos = Math.round((pos + 0.1) * 10) / 10;
             if (pos > 3.4) {
                 pos = 3.1;
@@ -49,7 +55,7 @@ function gameLoop() {
                 pos = 1.1;
             }
             lastDirection = "d";
-            SprLocateX += 2;
+            SprLocateX += speed;
             pos = 1.1;
         }
         else if (keys["s"]) {
@@ -57,7 +63,7 @@ function gameLoop() {
                 pos = 1.1;
             }
             lastDirection = "s";
-            SprLocateY += 2;
+            SprLocateY += speed;
             pos = Math.round((pos + 0.1) * 10) / 10;
             if (pos > 1.4) {
                 pos = 1.1;
@@ -68,7 +74,7 @@ function gameLoop() {
                 pos = 2.1;
             }
             lastDirection = "w";
-            SprLocateY -= 2;
+            SprLocateY -= speed;
             pos = Math.round((pos + 0.1) * 10) / 10;
 
             if (pos > 2.4 || pos < 2.0) {
@@ -79,6 +85,8 @@ function gameLoop() {
         lastMoveTime = Date.now();
     }
     MainSprite1(SprLocateX, SprLocateY, pos);
+    tree1(200, 400)
+    tree1(800, 150)
     requestAnimationFrame(gameLoop);
 }
 

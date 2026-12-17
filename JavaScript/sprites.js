@@ -498,3 +498,20 @@ function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
     }
     
 }
+function tree1(x,y) {
+
+    rect(x-70, y+45, 130, 60, "black")//Leaves
+    rect(x-55, y+25, 100, 100)
+    rect(x-65, y+50, 120, 50, 'rgb(62, 139, 47)')
+    rect(x-50, y+30, 90, 90)
+
+    rect(x-25, y+120, 40, 80, 'rgb(112, 69, 34)' )//Trunk
+    rect(x-25, y+120, 20, 80, 'rgb(76, 49, 29)')
+    rect(x-25, y+120, 10, 80, 'rgb(56, 37, 22)')
+    rect(x-15, y+175, 5, 25)
+    rect(x-20, y+135, 5, 15, 'rgb(76, 49, 29)')//Trunk/Detailing
+    rect(x-10, y+120, 5, 40, 'rgb(112, 69, 34)')
+    rect(x-5, y+175, 5, 25, 'rgb(76, 49, 29)')
+    rect(x-30, y+120, 5, 80, 'black')
+    rect(x+15, y+120, 5, 80, 'black')
+}
