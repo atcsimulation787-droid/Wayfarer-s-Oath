@@ -509,6 +509,40 @@ function MainSprite1(x, y, position){ //The Nameless One, AKA MainSprite1
         pixel(x-10, y+85, 'black') 
 
     }
+    else if (position === 3.2) {
+        rect(x-30, y, 45, 5, "black") //Head 
+        rect(x-35, y+5, 5, 30, "black")
+        rect(x+15, y+5, 5, 30, "black")
+        rect(x-30, y+15, 45, 25, 'rgb(250, 190, 86)')
+        rect(x-30, y+5, 45, 10, 'rgb(61, 29, 6)') //MainSprite1 Base
+        rect(x-5, y+15, 20, 10, 'rgb(82, 41, 12)')
+        rect(x+5, y+15, 10, 5, 'rgb(61, 29, 6)')
+        rect(x-30, y+10, 30, 5, 'rgb(82, 41, 12)')
+        rect(x+5, y+25, 10, 5)
+        rect(x-10, y+15, 5, 5)
+        rect(x-30, y+20, 10, 5, "black")
+        
+        rect(x-20, y+80, 25, 35, 'rgb(50, 44, 39)')//Legs
+        rect(x-20, y+80, 25, 15, 'rgb(57, 51, 46)')
+        rect(x-10, y+95, 15, 5)
+        rect(x-25, y+115, 35, 5, 'black')
+
+
+        rect(x-25, y+80, 35, 5, 'black')
+        rect(x-30, y+35, 10, 5, 'black') //Neck/Body
+        rect(x+5, y+35, 10, 5, 'black')
+        rect(x-25, y+35, 5, 80)
+        rect(x+5, y+35, 5, 80)
+        rect(x-20, y+35, 25, 45, 'rgb(39, 80, 49)')
+        rect(x-20, y+35, 25, 20, 'rgb(49, 91, 59)')
+        rect(x-10, y+55, 10, 5)
+        rect(x-10, y+60, 5, 25, 'rgb(250, 190, 86)')
+        pixel(x-10, y+40, 'black')
+        rect(x-5, y+45, 5, 40, 'black')
+        rect(x-15, y+45, 5, 40)
+        pixel(x-10, y+85, 'black') 
+
+    }
     
 }
 function tree1(x,y) {
