@@ -11,7 +11,7 @@ function pixel(x, y, color) {
 }
 let GrassyPlainsBG = "rgb(69, 201, 21)"
 let SwampyForestBG = 'rgba(29, 54, 19, 0.32)'
-
+let activeBG = GrassyPlainsBG
 SprLocateX = 600
 SprLocateY = 400
 let keys = {};
