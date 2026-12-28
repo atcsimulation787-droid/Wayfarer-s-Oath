@@ -52,11 +52,14 @@ function gameLoop() {
 
         else if (keys["d"]) {
             if (lastDirection !== "d") {
-                pos = 1.1;
+                pos = 4.1;
             }
             lastDirection = "d";
             SprLocateX += speed;
-            pos = 1.1;
+            pos = Math.round((pos + 0.1) * 10) / 10
+            if (pos > 4.4) {
+                pos = 4.1;
+            }
         }
         else if (keys["s"]) {
             if (lastDirection !== "s") {
