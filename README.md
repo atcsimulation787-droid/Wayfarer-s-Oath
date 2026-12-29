@@ -1,4 +1,4 @@
-# The Wayfarer's Oath
+# Wayfarer's Oath
 
 *A medieval fantasy mercenary adventure.*
 
