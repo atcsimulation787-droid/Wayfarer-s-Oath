@@ -44,8 +44,16 @@ You'll need:
 
 The game is currently in early development.
 
+Current features include:
+- Four-direction character movement.
+- Walking animations in all four directions.
+- A pixel-art forest environment.
+- Custom tree and rock sprites.
+- Grassy flower patches scattered throughout the environment.
+
 Planned features include:
 - Exploring the world.
+- A campsite.
 - Accepting mercenary quests.
 - Earning rewards.
 - Improving equipment and armor.
@@ -55,15 +63,16 @@ Planned features include:
 
 - JavaScript
 - HTML
+- HTML Canvas
 
 ## 🚧 Project Status
 
-**Early Development**
+**Early Development — v0.0.3**
 
-The character and visual foundations are being created. Gameplay features are still being developed.
+The visual foundations are coming together! Character animations, forest scenery, trees, rocks, and flower patches are being developed.
 
 More updates coming soon!
 
 ---
 
-*Thanks for checking out Wayfarer's Oath!*
+*
