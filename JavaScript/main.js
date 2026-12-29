@@ -90,6 +90,7 @@ function gameLoop() {
     MainSprite1(SprLocateX, SprLocateY, pos);
     tree1(200, 400)
     tree1(800, 150)
+    medRock(300, 350)
     requestAnimationFrame(gameLoop);
 }
 

@@ -814,3 +814,18 @@ function tree1(x,y) {
                 }
     }
 }
+function medRock(x, y) {
+    rect(x-35, y-5, 75, 20, 'rgb(25, 24, 26)')
+    pixel(x+35, y-10)
+    rect(x-30, y-15, 65, 10)
+    pixel(x-25, y-20)
+    rect(x-20, y-25, 40, 10)
+    rect(x+20, y-20, 10, 5)
+    rect(x-25, y-10, 50, 25, 'rgb(114, 110, 127)')
+    rect(x-15, y-20, 30, 25)
+    rect(x+15, y-15, 10, 5)
+    pixel(x-20, y-15)
+    rect(x-30, y, 5, 15)
+    rect(x+25, y-10, 5, 25)
+    rect(x+30, y-5, 5, 20)
+}
