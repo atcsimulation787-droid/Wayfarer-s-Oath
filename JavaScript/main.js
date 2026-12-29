@@ -24,7 +24,6 @@ document.addEventListener("keyup", function(event) {
 });
 let lastMoveTime = 0;
 let moveDelay = 100; // milliseconds
-
 pos = 1.1;
 speed = 2
 let lastDirection = ''
@@ -87,10 +86,21 @@ function gameLoop() {
 
         lastMoveTime = Date.now();
     }
+    grassyBG(0, 0)
+
     MainSprite1(SprLocateX, SprLocateY, pos);
+
+    medRock(700, 350)
+    medRock(265, 575)
+    medRock(200, 200)
+    medRock(1075, 500)
     tree1(200, 400)
+    tree1(315, 255)
+    tree1(100, 45)
     tree1(800, 150)
-    medRock(300, 350)
+    tree1(1125, 215)
+    tree1(1025, 350)
+    tree1(900, 450)
     requestAnimationFrame(gameLoop);
 }
 

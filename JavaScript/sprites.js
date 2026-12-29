@@ -815,7 +815,7 @@ function tree1(x,y) {
     }
 }
 function medRock(x, y) {
-    rect(x-35, y-5, 75, 20, 'rgb(25, 24, 26)')
+    rect(x-35, y-5, 75, 20, 'rgb(34, 34, 37)')
     pixel(x+35, y-10)
     rect(x-30, y-15, 65, 10)
     pixel(x-25, y-20)
@@ -828,4 +828,44 @@ function medRock(x, y) {
     rect(x-30, y, 5, 15)
     rect(x+25, y-10, 5, 25)
     rect(x+30, y-5, 5, 20)
+    rect(x-30, y+10, 25, 5, 'rgb(81, 79, 97)')
+    rect(x-30, y+5, 10, 5)
+    rect(x-15, y-20, 25, 5, 'rgb(139, 135, 148)')//Highlights
+    rect(x-5, y-15, 25, 5)
+    rect(x, y-10, 20, 5)
+    rect(x+15, y-5, 15, 5)
+    rect(x+20, y, 15, 5)
+    pixel(x+30, y+5)
+    rect(x, y-20, 15, 5, 'rgb(155, 151, 162)')
+    rect(x+10, y-15, 15, 5)
+    rect(x+20, y-10, 10, 5)
+    rect(x+25, y-5, 10, 5)
+}
+function flowerPatch(x, y) {
+    rect(x-30, y-10, 50, 30, 'rgb(85, 218, 38)')
+    rect(x-35, y-5, 5, 15)
+    rect(x-20, y+20, 35, 5)
+    rect(x-15, y+25, 20, 5)
+    rect(x-20, y-15, 30, 5)
+
+    rect(x-5, y, 15, 5, 'rgb(255, 244, 214)')//Flowers
+    rect(x, y-5, 5, 15)
+    pixel(x, y, 'rgb(245, 197, 66)')
+
+    rect(x-20, y+10, 15, 5, 'rgb(255, 244, 214)')
+    rect(x-15, y+5, 5, 15)
+    pixel(x-15, y+10, 'rgb(245, 197, 66)')
+
+    rect(x-25, y-5, 15, 5, 'rgb(255, 244, 214)')
+    rect(x-20, y-10, 5, 15)
+    pixel(x-20, y-5, 'rgb(245, 197, 66)')
+}
+function grassyBG(x, y) {
+    flowerPatch(700+x, 200+y)
+    flowerPatch(450+x, 300+y)
+    flowerPatch(800+x, 500+y)
+    flowerPatch(300+x, 650+y)
+    flowerPatch(175+x, 525+y)
+    flowerPatch(200+x, 100+y)
+
 }
