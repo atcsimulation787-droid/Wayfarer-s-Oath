@@ -13,7 +13,7 @@ let GrassyPlainsBG = "rgb(69, 201, 21)"
 let SwampyForestBG = 'rgba(29, 54, 19, 0.32)'
 let activeBG = GrassyPlainsBG
 SprLocateX = 600
-SprLocateY = 400
+SprLocateY = 200
 let keys = {};
 document.addEventListener("keydown", function(event) {
     keys[event.key.toLowerCase()] = true;
@@ -90,6 +90,7 @@ function gameLoop() {
 
     MainSprite1(SprLocateX, SprLocateY, pos);
 
+    campsiteBase(600, 450)
     medRock(700, 350)
     medRock(265, 575)
     medRock(200, 200)
