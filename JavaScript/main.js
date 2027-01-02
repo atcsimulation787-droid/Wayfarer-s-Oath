@@ -26,6 +26,9 @@ let lastMoveTime = 0;
 let moveDelay = 100; // milliseconds
 let stepStone = new Audio("audio/step-stone_p-1_12bit.wav");
 stepStone.volume = 1;
+let forestAmbience = new Audio("audio/freesound_community-forest-ambiance-30746.mp3");
+forestAmbience.loop = true;
+forestAmbience.volume = 1;
 pos = 1.1;
 speed = 2
 let lastDirection = ''
@@ -93,7 +96,9 @@ function gameLoop() {
         if (moving) {
             stepStone.play();
         }
-
+        if (forestAmbience.paused) {
+        forestAmbience.play();
+    }
         lastMoveTime = Date.now();
     }
     grassyBG(0, 0)
