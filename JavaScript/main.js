@@ -24,12 +24,15 @@ document.addEventListener("keyup", function(event) {
 });
 let lastMoveTime = 0;
 let moveDelay = 100; // milliseconds
+let stepStone = new Audio("audio/step-stone_p-1_12bit.wav");
+stepStone.volume = 1;
 pos = 1.1;
 speed = 2
 let lastDirection = ''
 function gameLoop() {
     rect(0, 0, 5000, 5000, GrassyPlainsBG);
     if (Date.now() - lastMoveTime >= moveDelay) {
+        moving = false;
         if (keys["shift"]) {
             speed = 4
         }
@@ -38,6 +41,7 @@ function gameLoop() {
         }
 
         if (keys["a"]) {
+            moving = true;
             if (lastDirection !== "a") {
                 pos = 3.1;
             }
@@ -50,6 +54,7 @@ function gameLoop() {
         }
 
         else if (keys["d"]) {
+            moving = true;
             if (lastDirection !== "d") {
                 pos = 4.1;
             }
@@ -61,6 +66,7 @@ function gameLoop() {
             }
         }
         else if (keys["s"]) {
+            moving = true;
             if (lastDirection !== "s") {
                 pos = 1.1;
             }
@@ -72,6 +78,7 @@ function gameLoop() {
             }
         }
         else if (keys["w"]) {
+            moving = true;
             if (lastDirection !== "w") {
                 pos = 2.1;
             }
@@ -82,6 +89,9 @@ function gameLoop() {
             if (pos > 2.4 || pos < 2.0) {
                 pos = 2.1;
             }
+        }
+        if (moving) {
+            stepStone.play();
         }
 
         lastMoveTime = Date.now();
