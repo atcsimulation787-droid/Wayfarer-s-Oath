@@ -1,6 +1,33 @@
 # Wayfarer's Oath
 
 *A medieval fantasy mercenary adventure.*
+## ⚔️ About the Game
+
+**Wayfarer's Oath** is a 2D pixel-art medieval fantasy game currently in development.
+
+You play as **The Nameless One**, a wandering mercenary who travels around, accepts quests, and gradually becomes more powerful.
+
+As you progress, you'll take on increasingly difficult quests, earn rewards, and improve your equipment.
+
+## 🎮 About Gameplay
+
+The game is currently in early development.
+
+Current features include:
+- Four-direction character movement.
+- Walking animations in all four directions.
+- A pixel-art forest environment.
+- Custom tree and rock sprites.
+- Grassy flower patches and background detailing.
+- A campsite with a tent and storage crate.
+
+Planned features include:
+- Exploring the world.
+- Interacting with campsite objects.
+- Accepting mercenary quests.
+- Earning rewards.
+- Improving equipment and armor.
+- Taking on increasingly difficult challenges.
 
 ## 🎮 How to Play
 
@@ -38,34 +65,6 @@ You'll need:
 
 4. Open the downloaded `Wayfarer-s-Oath` folder in Visual Studio Code.
 
-## ⚔️ About the Game
-
-**Wayfarer's Oath** is a 2D pixel-art medieval fantasy game currently in development.
-
-You play as **The Nameless One**, a wandering mercenary who travels around, accepts quests, and gradually becomes more powerful.
-
-As you progress, you'll take on increasingly difficult quests, earn rewards, and improve your equipment.
-
-## 🎮 About Gameplay
-
-The game is currently in early development.
-
-Current features include:
-- Four-direction character movement.
-- Walking animations in all four directions.
-- A pixel-art forest environment.
-- Custom tree and rock sprites.
-- Grassy flower patches and background detailing.
-- A campsite with a tent and storage crate.
-
-Planned features include:
-- Exploring the world.
-- Interacting with campsite objects.
-- Accepting mercenary quests.
-- Earning rewards.
-- Improving equipment and armor.
-- Taking on increasingly difficult challenges.
-
 ## 🛠️ Technologies
 
 - JavaScript
@@ -90,4 +89,3 @@ More updates coming soon!
 
 ---
 
-*
