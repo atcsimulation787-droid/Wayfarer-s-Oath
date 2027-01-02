@@ -81,7 +81,7 @@ You'll need:
 
 ## 🚧 Project Status
 
-**Early Development — v0.0.3**
+**Early Development — v0.0.4**
 
 The visual foundations are coming together! Character animations, forest scenery, environmental details, and campsite decorations are being developed.
 
